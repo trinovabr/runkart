@@ -1,12 +1,13 @@
 {
- "versao": "1.1.0",
- "pacote": "pacotes/runkart-1.1.0.pak",
- "sha256": "3168926ff479be36b4867307f0d54837174ec63f88504172e37869c63705aa52",
- "tamanho": 4081828,
+ "versao": "1.2.0",
+ "pacote": "pacotes/runkart-1.2.0.pak",
+ "sha256": "7cd265e11164c2a5058abafee64c3ae998db82fecfe274ac1ee76543379d1ca3",
+ "tamanho": 6732718,
  "notas": [
-  "Sala nova: cada piloto aparece no palco com o kart dele",
-  "Mapa da sala: escolher, aleatório ou votação",
-  "Câmbio refeito: puxa para subir marcha, empurra para reduzir",
-  "O jogo abre em tela cheia"
+  "Músicas novas no lounge e na corrida, e sons nos botões",
+  "Controle funciona em tudo, com vibração e botões configuráveis",
+  "Ajustes completos: brilho, volumes, comandos e mais",
+  "Garagem nova e três pistas em cada modo",
+  "Tela cheia que não sai com o ESC"
  ]
 }
