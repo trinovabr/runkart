@@ -1,10 +1,12 @@
 {
- "versao": "1.0.0",
- "pacote": "pacotes/runkart-1.0.0.pak",
- "sha256": "153650c69e85436632823ba21ea8e6ea20de993c6029f954cfdf4b52ed4b62e7",
- "tamanho": 4077555,
+ "versao": "1.1.0",
+ "pacote": "pacotes/runkart-1.1.0.pak",
+ "sha256": "3168926ff479be36b4867307f0d54837174ec63f88504172e37869c63705aa52",
+ "tamanho": 4081828,
  "notas": [
-  "Primeira versão instalável",
-  "Salas online com código, de 2 a 8 pilotos"
+  "Sala nova: cada piloto aparece no palco com o kart dele",
+  "Mapa da sala: escolher, aleatório ou votação",
+  "Câmbio refeito: puxa para subir marcha, empurra para reduzir",
+  "O jogo abre em tela cheia"
  ]
 }
