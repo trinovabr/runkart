@@ -1,0 +1,10 @@
+{
+ "versao": "1.0.0",
+ "pacote": "pacotes/runkart-1.0.0.pak",
+ "sha256": "153650c69e85436632823ba21ea8e6ea20de993c6029f954cfdf4b52ed4b62e7",
+ "tamanho": 4077555,
+ "notas": [
+  "Primeira versão instalável",
+  "Salas online com código, de 2 a 8 pilotos"
+ ]
+}
