@@ -1,13 +1,13 @@
 {
- "versao": "1.2.0",
- "pacote": "pacotes/runkart-1.2.0.pak",
- "sha256": "7cd265e11164c2a5058abafee64c3ae998db82fecfe274ac1ee76543379d1ca3",
- "tamanho": 6732718,
+ "versao": "1.3.0",
+ "pacote": "pacotes/runkart-1.3.0.pak",
+ "sha256": "7d866cc41b530882f562a9f2bdf5c49a310659113865f47174cd07f9992d7454",
+ "tamanho": 7702196,
  "notas": [
-  "Músicas novas no lounge e na corrida, e sons nos botões",
-  "Controle funciona em tudo, com vibração e botões configuráveis",
-  "Ajustes completos: brilho, volumes, comandos e mais",
-  "Garagem nova e três pistas em cada modo",
-  "Tela cheia que não sai com o ESC"
+  "Piloto homem ou mulher, à escolha na garagem",
+  "Capacete novo com as cores do seu kart",
+  "Corpo e cabelo reagem a batidas, zebras e freadas",
+  "Som novo no corte de giro, na largada e no túnel",
+  "Bazik entra como patrocinadora"
  ]
 }
