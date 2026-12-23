@@ -1,13 +1,13 @@
 {
- "versao": "1.3.0",
- "pacote": "pacotes/runkart-1.3.0.pak",
- "sha256": "7d866cc41b530882f562a9f2bdf5c49a310659113865f47174cd07f9992d7454",
- "tamanho": 7702196,
+ "versao": "1.3.1",
+ "pacote": "pacotes/runkart-1.3.1.pak",
+ "sha256": "f3bb8419645b148a06ca0d9fdbd6fecc1792d5d8106d4133509caba2ba7de340",
+ "tamanho": 7700456,
  "notas": [
+  "Pilota com formas mais naturais",
   "Piloto homem ou mulher, à escolha na garagem",
   "Capacete novo com as cores do seu kart",
   "Corpo e cabelo reagem a batidas, zebras e freadas",
-  "Som novo no corte de giro, na largada e no túnel",
-  "Bazik entra como patrocinadora"
+  "Som novo no corte de giro, na largada e no túnel"
  ]
 }
