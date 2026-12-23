@@ -1,13 +1,13 @@
 {
- "versao": "1.4.0",
- "pacote": "pacotes/runkart-1.4.0.pak",
- "sha256": "b308cfcf9cdef657bc25da15608f5536c98de6760a5fff6ad771e4b4b6b3aac4",
- "tamanho": 7720035,
+ "versao": "1.5.0",
+ "pacote": "pacotes/runkart-1.5.0.pak",
+ "sha256": "0197b87445ecebf13f508c1ac22ef82f1964137b1d256d3c26b26dd3ac3d1536",
+ "tamanho": 7805241,
  "notas": [
-  "Especiais: escolha o seu, encha a barra com pontos e solte",
-  "Cada especial tem uma cena própria do piloto",
-  "Vácuo que vira embalo para ultrapassar",
-  "Prova de Eliminação e rival da corrida",
-  "Desenho do controle nos ajustes, com cada botão"
+  "O óleo escorre em linha atrás do kart e fica na pista até o fim da corrida",
+  "Quem vence encosta, faz zerinho e sobe no banco para comemorar",
+  "O piloto em pé tem corpo novo, homem e mulher",
+  "O piloto se abaixa no turbo e no vácuo",
+  "Ele soca o volante na batida e se desespera quando fica para trás"
  ]
 }
