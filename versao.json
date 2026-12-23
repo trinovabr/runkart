@@ -1,14 +1,13 @@
 {
- "versao": "1.6.0",
- "pacote": "pacotes/runkart-1.6.0.pak",
- "sha256": "827d27c03023f728449341a616c0596dde348d8be17c009c3f72b3905926b005",
- "tamanho": 10020892,
+ "versao": "1.7.0",
+ "pacote": "pacotes/runkart-1.7.0.pak",
+ "sha256": "5592cd85269643ca5e6706ed9fc12b688f243040761ab47d14256c89c6a64d22",
+ "tamanho": 10020629,
  "notas": [
-  "Pilotos com movimentos de atores reais: levantar, comemorar, se irritar e lamentar",
-  "Óleo mais largo que faz o kart boiar, como numa aquaplanagem",
-  "Fumaça com volume que toma a pista e tampa a visão",
-  "Quem perde encosta e para o kart, sempre com a mão no volante enquanto anda",
-  "Falas em português, com ou sem palavrão, e legenda",
-  "Mouse gira a câmera e solta o especial, com ponteiro novo nos menus"
+  "Vozes novas e bem mais naturais, gravadas com as vozes do ElevenLabs",
+  "Palavrão agora vem com pi, e dá para tocar só as falas sem ele",
+  "Cada fala sai na hora certa, com 152 frases e sem repetir na mesma corrida",
+  "Online: o piloto dos outros jogadores não treme mais",
+  "Online: as reações e as falas dos jogadores aparecem iguais em todas as telas"
  ]
 }
