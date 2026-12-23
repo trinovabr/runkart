@@ -1,13 +1,14 @@
 {
- "versao": "1.7.0",
- "pacote": "pacotes/runkart-1.7.0.pak",
- "sha256": "5592cd85269643ca5e6706ed9fc12b688f243040761ab47d14256c89c6a64d22",
- "tamanho": 10020629,
+ "versao": "1.8.0",
+ "pacote": "pacotes/runkart-1.8.0.pak",
+ "sha256": "0b66fc0bca9703ffe2aac33e4753a56e0cf0e99102c81253a315c2f2f4610f4b",
+ "tamanho": 9010660,
  "notas": [
-  "Vozes novas e bem mais naturais, gravadas com as vozes do ElevenLabs",
-  "Palavrão agora vem com pi, e dá para tocar só as falas sem ele",
-  "Cada fala sai na hora certa, com 152 frases e sem repetir na mesma corrida",
-  "Online: o piloto dos outros jogadores não treme mais",
-  "Online: as reações e as falas dos jogadores aparecem iguais em todas as telas"
+  "A voz dos rivais vem de onde eles estão: dos lados, de trás, e mais baixa de longe",
+  "Falas curtas na hora da ação, com gritos no loop e nos saltos",
+  "Quem vence para na beira da pista, sobe no banco e comemora com a torcida",
+  "Mãos do piloto refeitas, e andando ele sempre mantém uma no volante",
+  "Rodas sempre apoiadas no asfalto e fim dos pulinhos sozinhos na pista",
+  "Kart parado agora é sólido: ninguém mais atravessa"
  ]
 }
