@@ -1,13 +1,14 @@
 {
- "versao": "1.5.0",
- "pacote": "pacotes/runkart-1.5.0.pak",
- "sha256": "0197b87445ecebf13f508c1ac22ef82f1964137b1d256d3c26b26dd3ac3d1536",
- "tamanho": 7805241,
+ "versao": "1.6.0",
+ "pacote": "pacotes/runkart-1.6.0.pak",
+ "sha256": "827d27c03023f728449341a616c0596dde348d8be17c009c3f72b3905926b005",
+ "tamanho": 10020892,
  "notas": [
-  "O óleo escorre em linha atrás do kart e fica na pista até o fim da corrida",
-  "Quem vence encosta, faz zerinho e sobe no banco para comemorar",
-  "O piloto em pé tem corpo novo, homem e mulher",
-  "O piloto se abaixa no turbo e no vácuo",
-  "Ele soca o volante na batida e se desespera quando fica para trás"
+  "Pilotos com movimentos de atores reais: levantar, comemorar, se irritar e lamentar",
+  "Óleo mais largo que faz o kart boiar, como numa aquaplanagem",
+  "Fumaça com volume que toma a pista e tampa a visão",
+  "Quem perde encosta e para o kart, sempre com a mão no volante enquanto anda",
+  "Falas em português, com ou sem palavrão, e legenda",
+  "Mouse gira a câmera e solta o especial, com ponteiro novo nos menus"
  ]
 }
