@@ -1,13 +1,13 @@
 {
- "versao": "1.3.1",
- "pacote": "pacotes/runkart-1.3.1.pak",
- "sha256": "f3bb8419645b148a06ca0d9fdbd6fecc1792d5d8106d4133509caba2ba7de340",
- "tamanho": 7700456,
+ "versao": "1.4.0",
+ "pacote": "pacotes/runkart-1.4.0.pak",
+ "sha256": "b308cfcf9cdef657bc25da15608f5536c98de6760a5fff6ad771e4b4b6b3aac4",
+ "tamanho": 7720035,
  "notas": [
-  "Pilota com formas mais naturais",
-  "Piloto homem ou mulher, à escolha na garagem",
-  "Capacete novo com as cores do seu kart",
-  "Corpo e cabelo reagem a batidas, zebras e freadas",
-  "Som novo no corte de giro, na largada e no túnel"
+  "Especiais: escolha o seu, encha a barra com pontos e solte",
+  "Cada especial tem uma cena própria do piloto",
+  "Vácuo que vira embalo para ultrapassar",
+  "Prova de Eliminação e rival da corrida",
+  "Desenho do controle nos ajustes, com cada botão"
  ]
 }
