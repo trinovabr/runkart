@@ -1,14 +1,7 @@
 {
- "versao": "1.8.0",
- "pacote": "pacotes/runkart-1.8.0.pak",
- "sha256": "0b66fc0bca9703ffe2aac33e4753a56e0cf0e99102c81253a315c2f2f4610f4b",
- "tamanho": 9010660,
- "notas": [
-  "A voz dos rivais vem de onde eles estão: dos lados, de trás, e mais baixa de longe",
-  "Falas curtas na hora da ação, com gritos no loop e nos saltos",
-  "Quem vence para na beira da pista, sobe no banco e comemora com a torcida",
-  "Mãos do piloto refeitas, e andando ele sempre mantém uma no volante",
-  "Rodas sempre apoiadas no asfalto e fim dos pulinhos sozinhos na pista",
-  "Kart parado agora é sólido: ninguém mais atravessa"
- ]
+ "versao": "1.9.0",
+ "pacote": "pacotes/runkart-1.9.0.pak",
+ "sha256": "13068d427d734c0a7e6b73417205141163cb03b4429efce28feb365d16aa7779",
+ "tamanho": 9641410,
+ "notas": []
 }
